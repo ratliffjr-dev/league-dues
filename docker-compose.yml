@@ -1,0 +1,39 @@
+services:
+  db:
+    image: mariadb:11.8
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: league
+      MARIADB_USER: league
+      MARIADB_PASSWORD: ${DB_PASSWORD:?run cp .env.example .env first}
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    volumes: [dbdata:/var/lib/mysql]
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 20
+
+  setup:
+    build: .
+    image: league-dues
+    env_file: .env
+    volumes: ["./private:/srv/private:ro"]
+    environment: &dburl
+      DATABASE_URL: mysql+pymysql://league:${DB_PASSWORD}@db/league?charset=utf8mb4
+    command: ["sh", "-c", "flask init-db && if [ \"$$DEMO_MODE\" = true ]; then flask seed-demo; fi"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  web:
+    image: league-dues
+    pull_policy: never
+    restart: unless-stopped
+    env_file: .env
+    volumes: ["./private:/srv/private:ro"]
+    environment: *dburl
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      setup: {condition: service_completed_successfully}
+
+volumes:
+  dbdata:

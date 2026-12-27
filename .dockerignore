@@ -1,0 +1,5 @@
+*
+!requirements.txt
+!league
+!demo/seed.json
+**/__pycache__

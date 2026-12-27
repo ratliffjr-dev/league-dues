@@ -1,0 +1,22 @@
+# Private: passwords, keys and your league's real details
+.env
+.env.*
+!.env.example
+private/*
+!private/README.md
+*.pem
+*.key
+
+# Databases and backups can hold real people's names
+*.db
+*.sqlite*
+*.sql
+*.csv
+instance/
+backups/
+
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

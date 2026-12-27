@@ -1,0 +1,563 @@
+{
+ "teams": [
+  {
+   "id": 1,
+   "name": "Blitz"
+  },
+  {
+   "id": 2,
+   "name": "Audible"
+  },
+  {
+   "id": 3,
+   "name": "Red Zone"
+  },
+  {
+   "id": 4,
+   "name": "Hail Mary"
+  }
+ ],
+ "users": [
+  {
+   "id": 1,
+   "name": "Marcus Hale",
+   "email": "marcus.hale@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": false,
+   "paid": 60
+  },
+  {
+   "id": 2,
+   "name": "Devin Cole",
+   "email": "devin.cole@example.com",
+   "role": "committee",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": true,
+   "paid": 80
+  },
+  {
+   "id": 3,
+   "name": "Andre Banks",
+   "email": "andre.banks@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 75
+  },
+  {
+   "id": 4,
+   "name": "Terrence Whitlow",
+   "email": "terrence.whitlow@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 4,
+   "waiver": true,
+   "paid": 45
+  },
+  {
+   "id": 5,
+   "name": "Malik Price",
+   "email": "malik.price@example.com",
+   "role": "committee",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 6,
+   "name": "Jordan Sutter",
+   "email": "jordan.sutter@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": true,
+   "paid": 100
+  },
+  {
+   "id": 7,
+   "name": "Corey Vaughn",
+   "email": "corey.vaughn@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": false,
+   "paid": 15
+  },
+  {
+   "id": 8,
+   "name": "Isaiah Mercer",
+   "email": "isaiah.mercer@example.com",
+   "role": "player",
+   "kind": "guest",
+   "approved": true,
+   "team": 4,
+   "waiver": true,
+   "paid": 140
+  },
+  {
+   "id": 9,
+   "name": "Darnell Doyle",
+   "email": "darnell.doyle@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": true,
+   "paid": 80
+  },
+  {
+   "id": 10,
+   "name": "Xavier Lang",
+   "email": "xavier.lang@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": false,
+   "paid": 0
+  },
+  {
+   "id": 11,
+   "name": "Quentin Rhodes",
+   "email": "quentin.rhodes@example.com",
+   "role": "committee",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 12,
+   "name": "Reggie Tate",
+   "email": "reggie.tate@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 4,
+   "waiver": true,
+   "paid": 75
+  },
+  {
+   "id": 13,
+   "name": "Miles Boone",
+   "email": "miles.boone@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": false,
+   "paid": 40
+  },
+  {
+   "id": 14,
+   "name": "Trey Avery",
+   "email": "trey.avery@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 15,
+   "name": "Elijah Knox",
+   "email": "elijah.knox@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 90
+  },
+  {
+   "id": 16,
+   "name": "Vince Ellery",
+   "email": "vince.ellery@example.com",
+   "role": "player",
+   "kind": "guest",
+   "approved": true,
+   "team": 4,
+   "waiver": true,
+   "paid": 140
+  },
+  {
+   "id": 17,
+   "name": "Omar Finch",
+   "email": "omar.finch@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 18,
+   "name": "Lamont Garland",
+   "email": "lamont.garland@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": true,
+   "paid": 80
+  },
+  {
+   "id": 19,
+   "name": "Kendrick Hobbs",
+   "email": "kendrick.hobbs@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 75
+  },
+  {
+   "id": 20,
+   "name": "Shawn Ingram",
+   "email": "shawn.ingram@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 4,
+   "waiver": false,
+   "paid": 45
+  },
+  {
+   "id": 21,
+   "name": "Byron Jessup",
+   "email": "byron.jessup@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 22,
+   "name": "Curtis Kirby",
+   "email": "curtis.kirby@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": true,
+   "paid": 100
+  },
+  {
+   "id": 23,
+   "name": "Jalen Lowell",
+   "email": "jalen.lowell@example.com",
+   "role": "player",
+   "kind": "guest",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 15
+  },
+  {
+   "id": 24,
+   "name": "Theo Maddox",
+   "email": "theo.maddox@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 4,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 25,
+   "name": "Wes Nash",
+   "email": "wes.nash@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": true,
+   "paid": 80
+  },
+  {
+   "id": 26,
+   "name": "Dante Oakes",
+   "email": "dante.oakes@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 2,
+   "waiver": false,
+   "paid": 0
+  },
+  {
+   "id": 27,
+   "name": "Nate Pruitt",
+   "email": "nate.pruitt@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 60
+  },
+  {
+   "id": 28,
+   "name": "Roland Quarles",
+   "email": "roland.quarles@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 4,
+   "waiver": true,
+   "paid": 75
+  },
+  {
+   "id": 29,
+   "name": "Greg Redd",
+   "email": "greg.redd@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 1,
+   "waiver": true,
+   "paid": 40
+  },
+  {
+   "id": 30,
+   "name": "Hakeem Sayles",
+   "email": "hakeem.sayles@example.com",
+   "role": "player",
+   "kind": "guest",
+   "approved": true,
+   "team": 2,
+   "waiver": true,
+   "paid": 140
+  },
+  {
+   "id": 31,
+   "name": "Leon Tully",
+   "email": "leon.tully@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": true,
+   "team": 3,
+   "waiver": true,
+   "paid": 90
+  },
+  {
+   "id": 32,
+   "name": "Percy Upton",
+   "email": "percy.upton@example.com",
+   "role": "player",
+   "kind": "member",
+   "approved": false,
+   "team": 4,
+   "waiver": false,
+   "paid": 0
+  }
+ ],
+ "games": [
+  {
+   "id": 1,
+   "week": 1,
+   "home": 1,
+   "away": 2,
+   "hs": 24,
+   "as": 18
+  },
+  {
+   "id": 2,
+   "week": 1,
+   "home": 3,
+   "away": 4,
+   "hs": 12,
+   "as": 30
+  },
+  {
+   "id": 3,
+   "week": 2,
+   "home": 1,
+   "away": 3,
+   "hs": 20,
+   "as": 20
+  },
+  {
+   "id": 4,
+   "week": 2,
+   "home": 2,
+   "away": 4,
+   "hs": 14,
+   "as": 28
+  },
+  {
+   "id": 5,
+   "week": 3,
+   "home": 1,
+   "away": 4,
+   "hs": 31,
+   "as": 24
+  },
+  {
+   "id": 6,
+   "week": 3,
+   "home": 2,
+   "away": 3,
+   "hs": 18,
+   "as": 12
+  },
+  {
+   "id": 7,
+   "week": 4,
+   "home": 1,
+   "away": 2,
+   "hs": 27,
+   "as": 21
+  },
+  {
+   "id": 8,
+   "week": 4,
+   "home": 3,
+   "away": 4,
+   "hs": 16,
+   "as": 22
+  },
+  {
+   "id": 9,
+   "week": 5,
+   "home": 1,
+   "away": 3,
+   "hs": null,
+   "as": null
+  },
+  {
+   "id": 10,
+   "week": 5,
+   "home": 2,
+   "away": 4,
+   "hs": null,
+   "as": null
+  },
+  {
+   "id": 11,
+   "week": 6,
+   "home": 1,
+   "away": 4,
+   "hs": null,
+   "as": null
+  },
+  {
+   "id": 12,
+   "week": 6,
+   "home": 2,
+   "away": 3,
+   "hs": null,
+   "as": null
+  }
+ ],
+ "donations": [
+  {
+   "name": "Team of '04",
+   "amount": 150,
+   "note": "For the rings. Make it count."
+  },
+  {
+   "name": "Harold Bright",
+   "amount": 50,
+   "note": "Still got the best arm in league history."
+  },
+  {
+   "name": "Anonymous",
+   "amount": 100,
+   "note": ""
+  },
+  {
+   "name": "Winston Pike",
+   "amount": 25,
+   "note": "Cookout money. Save me a plate."
+  },
+  {
+   "name": "Calvin Rourke",
+   "amount": 40,
+   "note": ""
+  }
+ ],
+ "requests": [
+  {
+   "id": 1,
+   "title": "Flags, cones and two game balls",
+   "category": "Equipment",
+   "vendor": "Sporting goods store",
+   "amount": 185,
+   "by": 5,
+   "approvals": [
+    2,
+    11
+   ],
+   "status": "approved"
+  },
+  {
+   "id": 2,
+   "title": "Jerseys for all four teams",
+   "category": "Jerseys",
+   "vendor": "Print shop quote",
+   "amount": 930,
+   "by": 5,
+   "approvals": [
+    2,
+    11
+   ],
+   "status": "approved"
+  },
+  {
+   "id": 3,
+   "title": "Championship rings",
+   "category": "Rings",
+   "vendor": "Ring company quote",
+   "amount": 480,
+   "by": 5,
+   "approvals": [
+    11
+   ],
+   "status": "pending"
+  },
+  {
+   "id": 4,
+   "title": "Cookout food and drinks",
+   "category": "Cookout",
+   "vendor": "Wholesale club",
+   "amount": 275,
+   "by": 11,
+   "approvals": [],
+   "status": "pending"
+  }
+ ],
+ "draft": {
+  "order": [
+   1,
+   3,
+   2,
+   4
+  ],
+  "captains": {
+   "1": 9,
+   "3": 3,
+   "2": 6,
+   "4": 12
+  }
+ }
+}

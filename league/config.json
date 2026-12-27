@@ -1,0 +1,38 @@
+{
+  "league": "Sunday Flag League",
+  "season": "2027",
+  "member_label": "League member",
+  "give_back": "a local cause",
+  "supporters": "friends, family and anyone who wants to back the league",
+  "goal": 3160,
+  "eligible": 60,
+  "approvals": 2,
+  "plans": [
+    {
+      "id": "monthly15",
+      "kind": "member",
+      "name": "Member, $15 a month",
+      "amount": 15,
+      "payments": 6,
+      "about": "6 payments, $90 for the season"
+    },
+    {
+      "id": "monthly20",
+      "kind": "member",
+      "name": "Member, $20 a month",
+      "amount": 20,
+      "payments": 6,
+      "about": "6 payments, $120 for the season. The extra goes toward giving back"
+    },
+    {
+      "id": "guest",
+      "kind": "guest",
+      "name": "Guest player",
+      "amount": 140,
+      "payments": 1,
+      "about": "One payment for the season, for players outside the league"
+    }
+  ],
+  "waiver_version": "draft-1",
+  "waiver": "DRAFT, NOT YET REVIEWED. I am choosing to play in this flag football league. I understand that football can cause injury, including serious injury, and I accept that risk. I agree that the league and its organizers are not responsible for injuries that happen while I take part. I confirm I am healthy enough to play."
+}
